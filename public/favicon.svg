@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262c2e"/>
+      <stop offset="1" stop-color="#070909"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#3df2a3" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#3df2a3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="14" fill="url(#glow)"/>
+  <!-- gauge arc -->
+  <path d="M 12.5 41 A 19.5 19.5 0 0 1 51.5 41" fill="none" stroke="#3a4543" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M 13 41 A 19 19 0 0 1 31.5 22.2" fill="none" stroke="#ffb02e" stroke-width="2.9" stroke-linecap="round"/>
+  <path d="M 32.5 22 A 19 19 0 0 1 38.5 23.1" fill="none" stroke="#3df2a3" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M 40.2 23.8 A 19 19 0 0 1 51 41" fill="none" stroke="#ff5e52" stroke-width="2.9" stroke-linecap="round"/>
+  <!-- needle -->
+  <line x1="32" y1="41" x2="21.5" y2="27" stroke="#ffb02e" stroke-opacity="0.28" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="21.2,26.4 35.2,38.2 32,41 28.8,38.2" fill="#ffb02e" stroke="#3a2200" stroke-width="0.8" stroke-linejoin="round"/>
+  <circle cx="32" cy="41" r="4.2" fill="#101514" stroke="#4a5552" stroke-width="1.4"/>
+  <circle cx="32" cy="41" r="2" fill="#ffb02e"/>
+  <text x="32" y="54.8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="7.5" letter-spacing="0.5" fill="#eef2ed">ST-1</text>
+</svg>
